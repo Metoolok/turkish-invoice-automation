@@ -1,0 +1,73 @@
+{
+  "id": "invoiceErrors001",
+  "name": "Invoice automation errors",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## If the main workflow crashes\nSends the name of the failed step to Telegram. Write your chat ID and choose your bot in **Report error**.",
+        "width": 700,
+        "height": 340,
+        "color": 3
+      },
+      "id": "node-21",
+      "name": "Note: errors",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -160
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "node-22",
+      "name": "When a workflow fails",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        40
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_CHAT_ID",
+        "text": "=Otomasyon hata verdi\nAkış: {{ $json.workflow.name }}\nAdım: {{ $json.execution?.lastNodeExecuted ?? '-' }}\nHata: {{ String($json.execution?.error?.message ?? $json.trigger?.error?.message ?? '-').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "node-23",
+      "name": "Report error",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        300,
+        40
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000
+    }
+  ],
+  "connections": {
+    "When a workflow fails": {
+      "main": [
+        [
+          {
+            "node": "Report error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Istanbul"
+  },
+  "active": false,
+  "pinData": {}
+}
