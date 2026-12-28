@@ -1,0 +1,245 @@
+{
+ "01-temiz.pdf": {
+  "supplier": "Örnek Kırtasiye A.Ş.",
+  "supplierTaxId": "9999999016",
+  "invoiceNumber": "ORN2026000000101",
+  "issueDate": "2026-12-02",
+  "currency": "TL",
+  "netTotal": "6.801,00",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "6.801,00",
+    "amount": "1.360,20"
+   }
+  ],
+  "vatTotal": "1.360,20",
+  "withheldVat": null,
+  "payableTotal": "8.161,20"
+ },
+ "02-uc-kdv-orani.pdf": {
+  "supplier": "Kurgu Gıda Pazarlama A.Ş.",
+  "supplierTaxId": "9999999032",
+  "invoiceNumber": "ORN2026000000102",
+  "issueDate": "2026-12-03",
+  "currency": "TL",
+  "netTotal": "5.842,20",
+  "vatLines": [
+   {
+    "rate": "%1",
+    "base": "1.875,00",
+    "amount": "18,75"
+   },
+   {
+    "rate": "%10",
+    "base": "2.880,00",
+    "amount": "288,00"
+   },
+   {
+    "rate": "%20",
+    "base": "1.087,20",
+    "amount": "217,44"
+   }
+  ],
+  "vatTotal": "524,19",
+  "withheldVat": null,
+  "payableTotal": "6.366,39"
+ },
+ "03-tevkifat.pdf": {
+  "supplier": "Farazi Temizlik Hizmetleri Ltd. Şti.",
+  "supplierTaxId": "9999999049",
+  "invoiceNumber": "ORN2026000000103",
+  "issueDate": "2026-12-04",
+  "currency": "TL",
+  "netTotal": "42.000,00",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "42.000,00",
+    "amount": "8.400,00"
+   }
+  ],
+  "vatTotal": "8.400,00",
+  "withheldVat": "7.560,00",
+  "payableTotal": "42.840,00"
+ },
+ "04-buyuk-tutar.pdf": {
+  "supplier": "Numune Makine Sanayi A.Ş.",
+  "supplierTaxId": "9999999057",
+  "invoiceNumber": "ORN2026000000104",
+  "issueDate": "2026-12-07",
+  "currency": "TL",
+  "netTotal": "1.284.650,75",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "1.284.650,75",
+    "amount": "256.930,15"
+   }
+  ],
+  "vatTotal": "256.930,15",
+  "withheldVat": null,
+  "payableTotal": "1.541.580,90"
+ },
+ "05-foto.jpg": {
+  "supplier": "Hayali Yazılım Ltd. Şti.",
+  "supplierTaxId": "9999999024",
+  "invoiceNumber": "ORN2026000000105",
+  "issueDate": "2026-12-08",
+  "currency": "TL",
+  "netTotal": "19.500,00",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "19.500,00",
+    "amount": "3.900,00"
+   }
+  ],
+  "vatTotal": "3.900,00",
+  "withheldVat": null,
+  "payableTotal": "23.400,00"
+ },
+ "06-bulanik-foto.jpg": {
+  "supplier": "Örnek Kırtasiye A.Ş.",
+  "supplierTaxId": "9999999016",
+  "invoiceNumber": "ORN2026000000106",
+  "issueDate": "2026-12-09",
+  "currency": "TL",
+  "netTotal": "3.784,00",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "2.494,00",
+    "amount": "498,80"
+   },
+   {
+    "rate": "%0",
+    "base": "1.290,00",
+    "amount": "0,00"
+   }
+  ],
+  "vatTotal": "498,80",
+  "withheldVat": null,
+  "payableTotal": "4.282,80"
+ },
+ "10-yanlis-toplam.pdf": {
+  "supplier": "Numune Makine Sanayi A.Ş.",
+  "supplierTaxId": "9999999057",
+  "invoiceNumber": "ORN2026000000110",
+  "issueDate": "2026-12-15",
+  "currency": "TL",
+  "netTotal": "7.632,00",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "7.632,00",
+    "amount": "1.526,40"
+   }
+  ],
+  "vatTotal": "1.526,40",
+  "withheldVat": null,
+  "payableTotal": "9.858,40"
+ },
+ "11-yanlis-kdv.pdf": {
+  "supplier": "Hayali Yazılım Ltd. Şti.",
+  "supplierTaxId": "9999999024",
+  "invoiceNumber": "ORN2026000000111",
+  "issueDate": "2026-12-15",
+  "currency": "TL",
+  "netTotal": "20.000,00",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "20.000,00",
+    "amount": "3.000,00"
+   }
+  ],
+  "vatTotal": "3.000,00",
+  "withheldVat": null,
+  "payableTotal": "23.000,00"
+ },
+ "12-hatali-vkn.pdf": {
+  "supplier": "Kurgu Gıda Pazarlama A.Ş.",
+  "supplierTaxId": "9999999033",
+  "invoiceNumber": "ORN2026000000112",
+  "issueDate": "2026-12-16",
+  "currency": "TL",
+  "netTotal": "9.600,00",
+  "vatLines": [
+   {
+    "rate": "%1",
+    "base": "9.600,00",
+    "amount": "96,00"
+   }
+  ],
+  "vatTotal": "96,00",
+  "withheldVat": null,
+  "payableTotal": "9.696,00"
+ },
+ "13-eski-kdv-orani.pdf": {
+  "supplier": "Örnek Kırtasiye A.Ş.",
+  "supplierTaxId": "9999999016",
+  "invoiceNumber": "ORN2026000000113",
+  "issueDate": "2026-12-17",
+  "currency": "TL",
+  "netTotal": "7.200,00",
+  "vatLines": [
+   {
+    "rate": "%18",
+    "base": "7.200,00",
+    "amount": "1.296,00"
+   }
+  ],
+  "vatTotal": "1.296,00",
+  "withheldVat": null,
+  "payableTotal": "8.496,00"
+ },
+ "14-numarasiz.pdf": {
+  "supplier": "Farazi Temizlik Hizmetleri Ltd. Şti.",
+  "supplierTaxId": "9999999049",
+  "invoiceNumber": null,
+  "issueDate": "2026-12-18",
+  "currency": "TL",
+  "netTotal": "2.700,00",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "2.700,00",
+    "amount": "540,00"
+   }
+  ],
+  "vatTotal": "540,00",
+  "withheldVat": null,
+  "payableTotal": "3.240,00"
+ },
+ "15-tekrar-foto.jpg": {
+  "supplier": "Örnek Kırtasiye A.Ş.",
+  "supplierTaxId": "9999999016",
+  "invoiceNumber": "ORN2026000000101",
+  "issueDate": "2026-12-02",
+  "currency": "TL",
+  "netTotal": "6.801,00",
+  "vatLines": [
+   {
+    "rate": "%20",
+    "base": "6.801,00",
+    "amount": "1.360,20"
+   }
+  ],
+  "vatTotal": "1.360,20",
+  "withheldVat": null,
+  "payableTotal": "8.161,20"
+ },
+ "18-fatura-degil.pdf": {
+  "supplier": null,
+  "supplierTaxId": null,
+  "invoiceNumber": null,
+  "issueDate": null,
+  "currency": null,
+  "netTotal": null,
+  "vatTotal": null,
+  "withheldVat": null,
+  "payableTotal": null,
+  "vatLines": []
+ }
+}
