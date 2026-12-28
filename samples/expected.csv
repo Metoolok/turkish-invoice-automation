@@ -1,0 +1,19 @@
+fileName,status,supplier,supplierTaxId,invoiceNumber,issueDate,netTotal,vatTotal,withheldVat,payableTotal,tests
+01-temiz.pdf,OK,Örnek Kırtasiye A.Ş.,9999999016,ORN2026000000101,2026-12-02,6801.0,1360.2,0.0,8161.2,"clean PDF, one KDV rate"
+02-uc-kdv-orani.pdf,OK,Kurgu Gıda Pazarlama A.Ş.,9999999032,ORN2026000000102,2026-12-03,5842.2,524.19,0.0,6366.39,three KDV rates on one invoice
+03-tevkifat.pdf,OK,Farazi Temizlik Hizmetleri Ltd. Şti.,9999999049,ORN2026000000103,2026-12-04,42000.0,8400.0,7560.0,42840.0,KDV withholding (9/10)
+04-buyuk-tutar.pdf,OK,Numune Makine Sanayi A.Ş.,9999999057,ORN2026000000104,2026-12-07,1284650.75,256930.15,0.0,1541580.9,large amount with thousand separators
+05-foto.jpg,OK,Hayali Yazılım Ltd. Şti.,9999999024,ORN2026000000105,2026-12-08,19500.0,3900.0,0.0,23400.0,phone photo
+06-bulanik-foto.jpg,OK,Örnek Kırtasiye A.Ş.,9999999016,ORN2026000000106,2026-12-09,3784.0,498.8,0.0,4282.8,"blurred, tilted, low contrast photo"
+07-efatura.xml,OK,Hayali Yazılım Ltd. Şti.,9999999024,ORN2026000000107,2026-12-10,8999.0,1799.8,0.0,10798.8,e-Fatura XML
+08-efatura-uc-oran.xml,OK,Kurgu Gıda Pazarlama A.Ş.,9999999032,ORN2026000000108,2026-12-11,17649.7,1170.94,0.0,18820.64,"e-Fatura XML, three KDV rates"
+09-efatura-tevkifat.xml,OK,Farazi Temizlik Hizmetleri Ltd. Şti.,9999999049,ORN2026000000109,2026-12-14,15750.0,3150.0,2835.0,16065.0,e-Fatura XML with withholding
+10-yanlis-toplam.pdf,REVIEW,Numune Makine Sanayi A.Ş.,9999999057,ORN2026000000110,2026-12-15,7632.0,1526.4,0.0,9858.4,one wrong digit in the total
+11-yanlis-kdv.pdf,REVIEW,Hayali Yazılım Ltd. Şti.,9999999024,ORN2026000000111,2026-12-15,20000.0,3000.0,0.0,23000.0,KDV does not match its base
+12-hatali-vkn.pdf,REVIEW,Kurgu Gıda Pazarlama A.Ş.,9999999033,ORN2026000000112,2026-12-16,9600.0,96.0,0.0,9696.0,VKN check digit is wrong
+13-eski-kdv-orani.pdf,REVIEW,Örnek Kırtasiye A.Ş.,9999999016,ORN2026000000113,2026-12-17,7200.0,1296.0,0.0,8496.0,old 18% KDV rate
+14-numarasiz.pdf,REVIEW,Farazi Temizlik Hizmetleri Ltd. Şti.,9999999049,,2026-12-18,2700.0,540.0,0.0,3240.0,no invoice number
+15-tekrar-foto.jpg,DUPLICATE,Örnek Kırtasiye A.Ş.,9999999016,ORN2026000000101,2026-12-02,6801.0,1360.2,0.0,8161.2,photo of invoice 01
+16-efatura-ileri-tarih.xml,REVIEW,Numune Makine Sanayi A.Ş.,9999999057,ORN2099000000116,2099-01-05,1980.0,396.0,0.0,2376.0,date in the future
+17-efatura-yanlis-toplam.xml,REVIEW,Hayali Yazılım Ltd. Şti.,9999999024,ORN2026000000117,2026-12-21,5400.0,1080.0,0.0,6840.0,XML total is wrong
+18-fatura-degil.pdf,REVIEW,,,,,,,,,not an invoice
