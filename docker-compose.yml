@@ -1,0 +1,16 @@
+services:
+  n8n:
+    image: n8nio/n8n:2.49.9   # the version this workflow was tested with
+    ports:
+      - "127.0.0.1:5678:5678"   # only reachable from this computer
+    environment:
+      GENERIC_TIMEZONE: Europe/Istanbul
+      TZ: Europe/Istanbul
+      N8N_DIAGNOSTICS_ENABLED: "false"
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./workflows:/workflows:ro
+    restart: unless-stopped
+
+volumes:
+  n8n_data:
